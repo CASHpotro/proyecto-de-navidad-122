@@ -1,0 +1,82 @@
+/* NAVIDAD: rojo + verde + dorado + blanco */
+
+.christmas-navbar {
+  background: linear-gradient(90deg, #b30000, #d40000, #b30000);
+  color: white !important;
+  font-weight: bold;
+  border-bottom: 4px solid #0a7a24;
+}
+
+.christmas-subnav {
+  background-color: #0f8a2d;
+  border-bottom: 3px solid gold;
+}
+
+.nav-text {
+  color: white !important;
+  font-weight: 600;
+}
+
+.nav-text:hover {
+  color: gold !important;
+  text-shadow: 0 0 5px white;
+}
+
+/* Contenedor general */
+.container {
+  margin-top: 15px;
+}
+/* 🟢 Marco navideño */
+.christmas-carousel {
+  border: 4px solid #b30000;
+  border-radius: 18px;
+  background: linear-gradient(120deg, #0f8a2d, #b30000);
+  padding: 10px;
+  box-shadow: 0 0 12px gold;
+  position: relative;
+  overflow: hidden;
+}
+
+/* 🟡 Indicadores navideños */
+.indicator-x {
+  background-color: rgba(255, 215, 0, 0.4) !important;
+  width: 12px !important;
+  height: 12px !important;
+  border-radius: 50%;
+}
+
+.carousel-indicators .active {
+  background-color: gold !important;
+  width: 14px !important;
+  height: 14px !important;
+}
+
+/* 🔴 Botones prev-next */
+.christmas-btn span {
+  background-color: rgba(255, 255, 255, 0.85);
+  padding: 12px;
+  border-radius: 50%;
+  border: 2px solid gold;
+}
+
+/* ❄️ Nieve (optimizada y sin bug) */
+.christmas-carousel::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  background-image: url("https://i.imgur.com/9N4Uke8.png");
+  background-size: cover;
+  animation: snowFall 14s linear infinite;
+  opacity: 0.35;
+}
+
+/* Animación suave */
+@keyframes snowFall {
+  0% { transform: translateY(-20%); }
+  100% { transform: translateY(20%); }
+}
+
